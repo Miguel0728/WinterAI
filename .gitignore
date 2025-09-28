@@ -1,0 +1,40 @@
+# Archivos de entorno y configuración
+.env
+*.env
+.env.local
+.env.development
+.env.production
+
+# Base de datos
+*.db
+*.sqlite
+*.sqlite3
+backup_*.db
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Flask
+instance/
+.webassets-cache
+
